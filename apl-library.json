@@ -1,0 +1,20 @@
+{
+  "name": "pydantic_graph",
+  "package": "pydantic-graph",
+  "version": "1.0.0",
+  "title": "مكتبة pydantic_graph — مكتبة pydantic_graph للغة APL للغة APL",
+  "description": "مكتبة pydantic_graph للغة APL. كلمات عربية للغة APL تلف حزمة pydantic_graph.",
+  "entry": "pydantic_graph_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pydantic-graph"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pydantic_graph"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pydantic_graph"
+}
